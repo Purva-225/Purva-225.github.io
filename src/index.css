@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #FAF9F5;
+    --bg-white: #FFFFFF;
+    --bg-projects: #FAF7F0;
+    --bg-stone: #EFEBE1;
+    --bg-contact: #FCF9F2;
+    --bg-footer: #F5F1E8;
+    --card-bg: #FFFEFA;
+    --ink-primary: #1D1C19;
+    --ink-secondary: #68645D;
+    --accent: #2457E6;
+    --accent-hover: #1D4ED8;
+    --border-warm: rgba(40, 34, 23, 0.10);
+    --shadow-warm: 0 12px 40px rgba(50, 43, 29, 0.06);
+
+    --bg-light: #FAF9F5;
+    --ink-dark: #1D1C19;
+    --ink-muted: #68645D;
+    --border-light: rgba(40, 34, 23, 0.12);
+
+    --background: 45 29% 97%;
+    --foreground: 216 13% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 216 13% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 13% 8%;
+    --primary: 224 80% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 44 21% 89%;
+    --secondary-foreground: 216 13% 8%;
+    --muted: 44 21% 89%;
+    --muted-foreground: 218 8% 35%;
+    --accent-hsl: 224 80% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 216 13% 88%;
+    --input: 216 13% 88%;
+    --ring: 224 80% 52%;
+    --radius: 0.625rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--bg-light);
+    color: var(--ink-dark);
+    font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(36, 87, 230, 0.18);
+    color: #121417;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Syntax highlighting for dark editorial code blocks */
+.hljs {
+  color: #E6EDF3;
+}
+.hljs-comment,
+.hljs-quote {
+  color: #8B949E;
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: #FF7B72;
+}
+.hljs-number,
+.hljs-literal,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag .hljs-attr {
+  color: #79C0FF;
+}
+.hljs-string,
+.hljs-doctag {
+  color: #A5D6FF;
+}
+.hljs-title,
+.hljs-section,
+.hljs-selector-id {
+  color: #D2A8FF;
+}
+.hljs-type,
+.hljs-built_in,
+.hljs-class .hljs-title {
+  color: #FFA657;
+}
+

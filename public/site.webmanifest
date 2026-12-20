@@ -1,0 +1,11 @@
+{
+  "name": "Purva Nigade Portfolio",
+  "short_name": "Purva Nigade",
+  "description": "Portfolio of Purva Nigade, Information Technology student at WCE Sangli.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F5",
+  "theme_color": "#2457E6",
+  "lang": "en-IN",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
